@@ -76,3 +76,5 @@ New to make.fun? Join here: https://make.fun/r/e0ar5hn0
 MIT licensed — see `LICENSE`.
 
 Entry verified locally from a foreign working directory; output is deterministic across runs and written only inside the harness output folder.
+
+Entry verified locally from a foreign working directory; output is deterministic across runs and written only inside the harness output folder.
